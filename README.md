@@ -1,6 +1,6 @@
 # Maria Kasimtseva
 
-Machine Learning · NLP · Data Science
+· Machine Learning · NLP · Data Science
 ## Projects
 
 - [Activation Steering](https://github.com/mariakasimceva0305-ux/T-bank_research_2) — learned denoising of GPT-2 activations; evaluating the trade-off between topic control and text quality.
